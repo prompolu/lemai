@@ -7,7 +7,8 @@ import { planFor } from '../paddle-webhook/plan.ts';
 
 const key = Deno.env.get('PADDLE_API_KEY')?.trim();
 const sandbox = Deno.env.get('PADDLE_ENV')?.trim() === 'sandbox';
-const clientToken = Deno.env.get('PADDLE_CLIENT_TOKEN')?.trim(); // public by design: it only opens Paddle's checkout
+// Public by design: it only opens Paddle's checkout. None in test mode: a test card would give a real plan for free.
+const clientToken = sandbox ? undefined : Deno.env.get('PADDLE_CLIENT_TOKEN')?.trim();
 const api = key ? paddleApi(key, sandbox) : null; // null until the Paddle secrets are set
 const admin = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!);
 const PRICES: Record<string, string | undefined> = { plus: Deno.env.get('PADDLE_PRICE_PLUS')?.trim(), pro: Deno.env.get('PADDLE_PRICE_PRO')?.trim(), max: Deno.env.get('PADDLE_PRICE_MAX')?.trim() };

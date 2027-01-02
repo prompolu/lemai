@@ -266,7 +266,7 @@ These steps can't be done from the CLI on the hosted project without `supabase c
 
 Stripe doesn't take businesses based in Morocco; Paddle does, and as merchant of record it also charges and pays VAT and sales tax for you. Fees: 5% + $0.50 per sale.
 
-1. **Sandbox first** (sandbox-vendors.paddle.com: test cards, no real money), then repeat in live. Set `PADDLE_ENV=sandbox` while testing; remove it for live.
+1. **Sandbox first** (sandbox-vendors.paddle.com: test cards, no real money), then repeat in live. Set `PADDLE_ENV=sandbox` while testing; remove it for live. While it is set, `billing` hides the plan buttons and refuses checkout, because a test card would give a real plan: to try a test purchase, take that check out on a test project, never on the live one.
 2. **Products:** three products with a monthly price each, in US dollars: Plus at $6.90 (`PADDLE_PRICE_PLUS`), Pro at $18 (`PADDLE_PRICE_PRO`), Max at $70 (`PADDLE_PRICE_MAX`). The ids start with `pri_`.
 3. **Checkout page:** in live, add `prompolu.github.io` under *Paddle → Checkout → Website approval*. Set *Checkout settings → Default payment link* to `https://prompolu.github.io/lemai/pay.html`. Checkout opens there (`web/pay.html`).
 4. **Keys:** *Developer tools → Authentication*: an API key (`PADDLE_API_KEY`) with only Customers *write*, Transactions *write*, Subscriptions *write* and Customer portal sessions *write*; and a client-side token (`PADDLE_CLIENT_TOKEN`, public by design). Also set that token as a GitHub repository **variable** with the same name: the checkout page then uses only this token, whatever a link says. Change both together when going live.

@@ -1,29 +1,29 @@
 title: Meilleure IA gratuite au Maroc en 2026 : le comparatif
-description: Quelle IA gratuite utiliser au Maroc ? ChatGPT, Gemini, Copilot, Claude, DeepSeek et Lemai comparés : darija, prix en dirhams, offre étudiants, documents. Vérifié le 16 décembre 2026.
-updated: 2026-12-16
+description: Quelle IA gratuite utiliser au Maroc ? ChatGPT, Gemini, Copilot, Claude, DeepSeek et Lemai comparés : darija, prix en dirhams, documents. Vérifié le 16 décembre 2026.
+updated: 2027-01-02
 ---
 # Quelle IA gratuite utiliser au Maroc ?
 
-Il n’y a pas une seule meilleure IA : ChatGPT, Gemini, Copilot, Claude et DeepSeek ont tous une offre gratuite utilisable au Maroc, et chacun est fort sur autre chose. Étudiant, prenez d’abord l’offre Google gratuite pendant un an. Pour écrire en darija, faire un CV ou une facture en PDF, ou être guidé clic par clic sur votre ordinateur, essayez Lemai. Le mieux reste de poser la même question à deux d’entre elles.
+Il n’y a pas une seule meilleure IA : ChatGPT, Gemini, Copilot, Claude et DeepSeek ont tous une offre gratuite utilisable au Maroc, et chacun est fort sur autre chose. Pour écrire en darija, faire un CV ou une facture en PDF, ou être guidé clic par clic sur votre ordinateur, essayez Lemai. Le mieux reste de poser la même question à deux d’entre elles.
 
-*Cette page est écrite par Lemai, qui utilise lui-même Google Gemini pour son chat : lisez-la comme telle. Faits relevés le 16 décembre 2026 dans les sources citées ; les offres changent souvent.*
+*Cette page est écrite par Lemai, qui utilise lui-même Google Gemini pour son chat : lisez-la comme telle. Faits relevés le 16 décembre 2026 dans les sources citées, offre étudiants de Google revue le 2 janvier 2027 ; les offres changent souvent.*
 
 ## Le tableau
 
 | | Offre gratuite | Point fort | À savoir au Maroc |
 |---|---|---|---|
 | **ChatGPT** | Oui, avec des limites | Usage général, voix, images | Go, Plus et Pro facturés en dollars, par carte |
-| **Gemini** | Oui | Recherche approfondie, Gmail et Google Docs | Un an de Google AI Plus offert aux étudiants marocains |
+| **Gemini** | Oui | Recherche approfondie, Gmail et Google Docs | L’année gratuite pour étudiants était à activer avant le 31 décembre 2026 |
 | **Copilot** | Oui | Intégré à Windows et Microsoft 365 | Déjà sur la plupart des PC Windows récents |
 | **Claude** | Oui, avec un quota qui se recharge | Longs textes, rédaction, code | Facturé en dollars |
 | **DeepSeek** | Oui | Raisonnement, code, bon rapport qualité-prix | Vos données partent en Chine : évitez les documents sensibles |
 | **Lemai** | 20 questions par jour, sans carte | Darija, CV, factures et fiches en PDF, guide sur l’écran | Plus à 6,90 $ par mois, environ 70 DH |
 
-Sources : disponibilité et quotas selon [Mediaterranee](https://www.mediaterranee.com/index%2Ephp/guides/chatgpt-claude-gemini-ou-mistral-quel-assistant-ia-choisir) et [Promptfacile](https://promptfacile.fr/ia-gratuite) ; points forts selon [le comparatif du Blog du Modérateur](https://www.blogdumoderateur.com/meilleure-ia-comparatif-bdm/) ; offre étudiants selon [Le360](https://en.le360.ma/technology/moroccan-students-can-now-get-one-year-of-google-ai-plus-for-free_243ZHDS5IFCF5OUIQSMLWQ5P3E/).
+Sources : disponibilité et quotas selon [Mediaterranee](https://www.mediaterranee.com/index%2Ephp/guides/chatgpt-claude-gemini-ou-mistral-quel-assistant-ia-choisir) et [Promptfacile](https://promptfacile.fr/ia-gratuite) ; points forts selon [le comparatif du Blog du Modérateur](https://www.blogdumoderateur.com/meilleure-ia-comparatif-bdm/) ; date limite de l’offre étudiants selon [Le Matin](https://lematin.ma/enseignement/google-ai-plus-gratuit-un-an-pour-les-etudiants-marocains/361897).
 
 ## Selon ce que vous voulez faire
 
-- **Réviser ou faire un exposé :** Gemini avec l’offre étudiants, ou Lemai pour une explication en darija et une fiche en PDF. Voir [l’IA pour étudiants](/ia/etudiants-maroc/).
+- **Réviser ou faire un exposé :** Gemini, ou Lemai pour une explication en darija et une fiche en PDF. Voir [l’IA pour étudiants](/ia/etudiants-maroc/).
 - **Écrire en darija :** tous comprennent la darija écrite, plus ou moins bien. Lemai répond dans la langue de votre message. Voir [IA en darija](/ia/darija/).
 - **Un CV, une lettre, une facture :** Lemai les rend en PDF prêts à envoyer. Voir [CV](/ia/cv-maroc/), [lettre de motivation](/ia/lettre-de-motivation-maroc/) et [facture](/ia/facture-devis-maroc/).
 - **Parler à voix haute :** ChatGPT ou Gemini. Lemai répond par écrit.
@@ -47,7 +47,7 @@ Aucun test indépendant ne les classe tous. Les grands assistants comprennent la
 
 ### Les étudiants marocains ont-ils une IA payante gratuite ?
 
-Oui : Google offre un an de Google AI Plus aux étudiants marocains, selon Le360. Une carte est demandée à l’inscription ; vérifiez les conditions sur le site de Google.
+Plus pour une nouvelle inscription : l’année gratuite de Google AI Plus était à activer avant le 31 décembre 2026, selon Le Matin. Google l’a proposée deux années de suite ; vérifiez sur son site si elle revient.
 
 ### Lemai est-il une IA marocaine ?
 

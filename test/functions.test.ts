@@ -98,7 +98,12 @@ test('billing: checkout, portal and switching, never two subscriptions', async (
   assert.deepEqual((await off.call({ action: 'status' })).json, { enabled: false });
   assert.equal((await off.call({ action: 'checkout' }, 'alice')).status, 503);
 
-  const { pg, call } = await start('billing', PADDLE);
+  // Paddle's test mode: no plan buttons and no checkout, or a test card would give a real plan for free.
+  const testMode = await start('billing', PADDLE);
+  assert.deepEqual((await testMode.call({ action: 'status' })).json, { enabled: false });
+  assert.equal((await testMode.call({ action: 'checkout', plan: 'pro' }, 'alice')).status, 503);
+
+  const { pg, call } = await start('billing', { ...PADDLE, PADDLE_ENV: '' });
   assert.deepEqual((await call({ action: 'status' })).json, { enabled: true });
   let subs: Any[] = [], page = 'https://prompolu.github.io/lemai/pay.html?_ptxn=1';
   outside.net = (u, init) => {
@@ -113,7 +118,7 @@ test('billing: checkout, portal and switching, never two subscriptions', async (
   assert.equal((await call({ action: 'checkout', plan: 'toString' }, 'alice')).status, 400);
   assert.equal((await call({ action: 'switch', plan: 'nope' }, 'alice')).status, 400);
   assert.equal((await call({ action: 'switch', plan: 'max' }, 'alice')).status, 409);
-  assert.equal((await call({ action: 'checkout', plan: 'pro' }, 'alice')).json.url, `${page}#token=test_tok&env=sandbox`);
+  assert.equal((await call({ action: 'checkout', plan: 'pro' }, 'alice')).json.url, `${page}#token=test_tok&env=production`);
   assert.equal((await pg.query<Any>('select paddle_customer_id c from public.profiles where id = $1', [ALICE])).rows[0].c, 'ctm_1');
   subs = [sub('pri_pro')];
   assert.equal((await call({ action: 'checkout', plan: 'max' }, 'alice')).json.url, 'https://portal'); // already subscribed
