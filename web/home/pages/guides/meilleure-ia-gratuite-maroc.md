@@ -13,7 +13,7 @@ Il n’y a pas une seule meilleure IA : ChatGPT, Gemini, Copilot, Claude et Deep
 | | Offre gratuite | Point fort | À savoir au Maroc |
 |---|---|---|---|
 | **ChatGPT** | Oui, avec des limites | Usage général, voix, images | Go, Plus et Pro facturés en dollars, par carte |
-| **Gemini** | Oui | Recherche approfondie, Gmail et Google Docs | L’année gratuite pour étudiants était à activer avant le 31 décembre 2026 |
+| **Gemini** | Oui | Recherche approfondie, Gmail et Google Docs | L’année gratuite pour étudiants était à activer au plus tard le 31 décembre 2026 |
 | **Copilot** | Oui | Intégré à Windows et Microsoft 365 | Déjà sur la plupart des PC Windows récents |
 | **Claude** | Oui, avec un quota qui se recharge | Longs textes, rédaction, code | Facturé en dollars |
 | **DeepSeek** | Oui | Raisonnement, code, bon rapport qualité-prix | Vos données partent en Chine : évitez les documents sensibles |
@@ -47,7 +47,7 @@ Aucun test indépendant ne les classe tous. Les grands assistants comprennent la
 
 ### Les étudiants marocains ont-ils une IA payante gratuite ?
 
-Plus pour une nouvelle inscription : l’année gratuite de Google AI Plus était à activer avant le 31 décembre 2026, selon Le Matin. Google l’a proposée deux années de suite ; vérifiez sur son site si elle revient.
+Non, pas pour une nouvelle inscription : l’année gratuite de Google AI Plus était à activer au plus tard le 31 décembre 2026, selon Le Matin. Google l’a proposée deux années de suite ; vérifiez sur son site si elle revient.
 
 ### Lemai est-il une IA marocaine ?
 
